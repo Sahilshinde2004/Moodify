@@ -1,0 +1,420 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1460 >>
+stream
+0.10 0.08 0.18 rg 0 0 595 842 re f
+0.48 0.27 0.78 rg 0 0 595 12 re f
+0.47 0.28 0.78 rg 48 565 499 2 re f
+1 1 1 rg BT /F2 38 Tf 1 0 0 1 62.0 690.0 Tm (MOODIFY) Tj ET
+0.82 0.72 1 rg BT /F2 21 Tf 1 0 0 1 62.0 642.0 Tm (VIVA PROJECT GUIDE) Tj ET
+0.9 0.88 0.96 rg BT /F1 12 Tf 1 0 0 1 62.0 606.0 Tm (Code walkthrough | Live demo | Likely questions) Tj ET
+1 1 1 rg BT /F2 14 Tf 1 0 0 1 62.0 535.0 Tm (Java 17 + Swing desktop application) Tj ET
+0.82 0.8 0.88 rg BT /F1 10 Tf 1 0 0 1 62.0 510.0 Tm (Prepared from the current Moodify source tree) Tj ET
+0.82 0.72 1 rg BT /F2 13 Tf 1 0 0 1 62.0 442.0 Tm (What to present) Tj ET
+0.94 0.93 0.97 rg BT /F1 11 Tf 1 0 0 1 72.0 416.0 Tm (- Default runnable app and screen flow) Tj ET
+0.94 0.93 0.97 rg BT /F1 11 Tf 1 0 0 1 72.0 393.0 Tm (- Models, recommendation algorithm and services) Tj ET
+0.94 0.93 0.97 rg BT /F1 11 Tf 1 0 0 1 72.0 370.0 Tm (- Local persistence and audio playback) Tj ET
+0.94 0.93 0.97 rg BT /F1 11 Tf 1 0 0 1 72.0 347.0 Tm (- Separate MySQL variant and payroll concepts) Tj ET
+0.94 0.93 0.97 rg BT /F1 11 Tf 1 0 0 1 72.0 324.0 Tm (- Demo script, limitations and viva Q&A) Tj ET
+1 1 1 rg BT /F2 11 Tf 1 0 0 1 62.0 246.0 Tm (Start in the project root with: mvn exec:java) Tj ET
+0.75 0.72 0.82 rg BT /F1 8.5 Tf 1 0 0 1 62.0 90.0 Tm (Note: The default app is the local-file Swing version. The database app is a separate entry point.) Tj ET
+0.75 0.72 0.82 rg BT /F1 8 Tf 1 0 0 1 510 28 Tm (Page 1 of 7) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6623 >>
+stream
+0.12 0.10 0.22 rg 0 0 595 842 re f
+0.47 0.28 0.78 rg 0 0 595 8 re f
+0.78 0.72 0.9 rg BT /F2 8 Tf 1 0 0 1 48.0 808.0 Tm (MOODIFY | VIVA PROJECT GUIDE) Tj ET
+0.47 0.28 0.78 RG 48 798 m 547 798 l S
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 775.0 Tm (1. The project in one minute) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 752.0 Tm (Moodify is a Java desktop music recommendation application. A user selects a mood, sees matching) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 740.0 Tm (songs, searches the catalogue, plays an audio preview, marks favourites, and reviews listening) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 728.0 Tm (history. The primary presentation version is a Java Swing app with local text-file persistence; it) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 716.0 Tm (does not need MySQL.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 700.0 Tm (The source tree also contains a separate database-backed application under) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 688.0 Tm (src/main/java/com/moodify and a payroll concepts demo. These are additional examples in the same) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 676.0 Tm (project, not the default screen flow. The Maven default entry point is App.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 657.0 Tm (2. Run it live for your viva) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 634.0 Tm (Prerequisites: Java Development Kit 17 and Maven installed and available in PowerShell. A) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 622.0 Tm (graphical Windows desktop is required because the app uses Swing.) Tj ET
+0.93 0.92 0.96 rg 48 582.0 499 28.0 re f
+0.12 0.12 0.16 rg BT /F1 8.3 Tf 1 0 0 1 57.0 596.0 Tm (mvn clean package; mvn exec:java) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 576.0 Tm (The first command cleans old build output and compiles/packages the source. The second runs the) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 564.0 Tm (Maven exec plugin using the configured main class App. Keep the terminal working directory at the) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 552.0 Tm (project root: the local persistence files and audio paths are relative to that directory.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 536.0 Tm (Useful checks: java -version should report Java 17; mvn -version should show Maven and the Java) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 524.0 Tm (runtime. Stop the application by closing its Swing window or pressing Ctrl+C in the terminal.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 508.0 Tm (4-minute demo sequence) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 493.0 Tm (- Start at the welcome screen and click GET STARTED.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 479.0 Tm (- On the dashboard, point out five moods, My Favourites, Listening History, Surprise Me, and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 467.0 Tm (  Back to Welcome.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 453.0 Tm (- Choose HAPPY. Explain that the mood is matched against each Song mood in) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 441.0 Tm (  RecommendationService.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 427.0 Tm (- Search by part of a title or artist. Point out song title, artist, genre and duration.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 413.0 Tm (- Click the star to add a favourite. Click Play to start the WAV preview; click Stop to stop) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 401.0 Tm (  playback. Playing also adds the song to listening history.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 387.0 Tm (- Use Back to Dashboard, open My Favourites and remove the song, then open Listening History) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 375.0 Tm (  and demonstrate Clear History with its confirmation prompt.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 361.0 Tm (- Return to the dashboard, click Back to Welcome, and close the app. If time permits, restart) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 349.0 Tm (  it and show that favourites/history are loaded from their text files.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 332.0 Tm (3. What each part does) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 309.0 Tm (The code is organized into Java packages. Packages separate responsibilities; they are not) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 297.0 Tm (processes or separate programs. The primary packages are model, data, service, ui and utility.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 281.0 Tm (- App.java: composition/root startup. Creates the shared services, loads sample songs into the) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 269.0 Tm (  recommendation service, and opens the first screen on Swing Event Dispatch Thread.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 255.0 Tm (- model: Song holds a song record; Mood is an enum listing HAPPY, SAD, ENERGETIC, CALM and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 243.0 Tm (  ROMANTIC.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 229.0 Tm (- data.SongData: creates and returns the sample catalogue \(15 Song objects, three per mood\).) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 217.0 Tm (  This is in-memory seed data, not a database.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 203.0 Tm (- service.RecommendationService: stores songs, filters by mood and picks a random song.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 189.0 Tm (- service.FavouriteService and HistoryService: add/remove/list data and read/write their text) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 177.0 Tm (  files.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 163.0 Tm (- ui: Swing JFrame/JPanel classes that present screens, controls and event handlers.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 149.0 Tm (- utility.AudioPlayer: opens, starts, stops and queries a Java Sound Clip.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 135.0 Tm (Main flow: App -> WelcomeFrame -> DashboardFrame -> MoodSelectionPanel -> RecommendationFrame.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 123.0 Tm (Dashboard also opens FavouriteFrame and HistoryFrame. Service instances are passed into frames) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 111.0 Tm (\(constructor injection\), so screens use the same state and updates are preserved when navigating.) Tj ET
+0.75 0.72 0.82 rg BT /F1 8 Tf 1 0 0 1 510 28 Tm (Page 2 of 7) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 6967 >>
+stream
+0.12 0.10 0.22 rg 0 0 595 842 re f
+0.47 0.28 0.78 rg 0 0 595 8 re f
+0.78 0.72 0.9 rg BT /F2 8 Tf 1 0 0 1 48.0 808.0 Tm (MOODIFY | VIVA PROJECT GUIDE) Tj ET
+0.47 0.28 0.78 RG 48 798 m 547 798 l S
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 775.0 Tm (4. Startup and model code walkthrough) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 752.0 Tm (App.main) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 737.0 Tm (main creates RecommendationService, gets SongData.getSongs\(\), then adds each song using a method) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 725.0 Tm (reference \(recommendationService::addSong\). It creates FavouriteService and HistoryService, whose) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 713.0 Tm (constructors load previous file data, then uses SwingUtilities.invokeLater to construct and show) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 701.0 Tm (WelcomeFrame. Swing UI creation on the Event Dispatch Thread \(EDT\) is standard Swing thread-safety) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 689.0 Tm (practice.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 673.0 Tm (The three services are created once and passed through screens rather than recreated on) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 661.0 Tm (navigation. That keeps favorites/history state consistent during the current run.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 645.0 Tm (Song and Mood) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 630.0 Tm (Song is a model class with songName, artistName, mood, genre and duration fields. Its constructor) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 618.0 Tm (initializes them, getters expose values, and displaySong prints them. Mood is an enum: a fixed set) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 606.0 Tm (of allowed mood constants, safer than arbitrary mood strings for selection and comparisons.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 590.0 Tm (In this version Song.mood is stored as String, while the selected mood is Mood.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 578.0 Tm (RecommendationService compares song.getMood\(\) to mood.name\(\) without case sensitivity. An) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 566.0 Tm (improvement would be storing Mood directly in Song to gain compile-time type safety.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 550.0 Tm (Catalogue and recommendation algorithm) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 535.0 Tm (SongData.getSongs builds a new ArrayList and fills it with 15 hard-coded examples: Ilahi, Love You) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 523.0 Tm (Zindagi, Uptown Funk; Channa Mereya, Agar Tum Saath Ho, Someone Like You; Zinda, Believer, Hall of) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 511.0 Tm (Fame; Kun Faya Kun, Perfect, Photograph; Tum Hi Ho, Raataan Lambiyan and Perfect Duet.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 495.0 Tm (recommendSongs\(mood\) scans the list once. For every song whose mood string equals mood.name\(\), it) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 483.0 Tm (appends the song to a result list. Time complexity is O\(n\), where n is the catalogue size;) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 471.0 Tm (additional result storage is O\(k\), where k is the matches. getRandomSong returns null for an empty) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 459.0 Tm (list; otherwise it selects a random valid index.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 440.0 Tm (5. Screens and navigation) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 417.0 Tm (- WelcomeFrame: title/subtitle and GET STARTED. The button constructs a DashboardFrame with) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 405.0 Tm (  the same services, shows it and disposes the welcome frame.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 391.0 Tm (- DashboardFrame: layout built with BorderLayout and nested panels. Offers five mood buttons,) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 379.0 Tm (  favourites/history shortcuts, Surprise Me and Back to Welcome.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 365.0 Tm (- MoodSelectionPanel: creates one JButton per mood. Each listener records selectedMood, asks) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 353.0 Tm (  the recommendation service for matches, creates RecommendationFrame and displays it.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 339.0 Tm (- RecommendationFrame: displays song cards in a scroll pane with search, Play, Stop, Add to) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 327.0 Tm (  History and star controls. Back to Dashboard disposes the recommendation window and restores) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 315.0 Tm (  the existing dashboard.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 301.0 Tm (- FavouriteFrame: shows saved songs; Remove updates the service and redraws the list. Back) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 289.0 Tm (  returns to the dashboard.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 275.0 Tm (- HistoryFrame: shows newest entries first; Clear History asks for confirmation before) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 263.0 Tm (  deleting entries. Back returns to the dashboard.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 249.0 Tm (Swing building blocks to explain: JFrame is a top-level window; JPanel groups components; JButton) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 237.0 Tm (fires ActionEvents; JLabel displays text; JTextField accepts search text; JScrollPane adds) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 225.0 Tm (scrolling. Layout managers \(BorderLayout, GridLayout, BoxLayout and FlowLayout\) position) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 213.0 Tm (components without fixed coordinates.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 197.0 Tm (Navigation is implemented by event listeners. The content frames receive the existing) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 185.0 Tm (DashboardFrame reference; their Back buttons dispose the child and show/raise the dashboard. The) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 173.0 Tm (dashboard Back button creates a new welcome window and disposes itself.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 154.0 Tm (6. Search and state management) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 131.0 Tm (The search listener trims and lowercases the query, loops through allSongs and adds matches when) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 119.0 Tm (the title OR artist contains the query. An empty query matches every song because every string) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 107.0 Tm (contains the empty string.) Tj ET
+0.75 0.72 0.82 rg BT /F1 8 Tf 1 0 0 1 510 28 Tm (Page 3 of 7) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 7190 >>
+stream
+0.12 0.10 0.22 rg 0 0 595 842 re f
+0.47 0.28 0.78 rg 0 0 595 8 re f
+0.78 0.72 0.9 rg BT /F2 8 Tf 1 0 0 1 48.0 808.0 Tm (MOODIFY | VIVA PROJECT GUIDE) Tj ET
+0.47 0.28 0.78 RG 48 798 m 547 798 l S
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 778.0 Tm (Important viva caveat: allSongs is populated from the full SongData catalogue, not the selected) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 766.0 Tm (mood list. Therefore searching from a mood recommendation screen can show results from other) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 754.0 Tm (moods. This is a known behavior/limitation in the current code; a focused fix would search within) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 742.0 Tm (the current mood result list or provide an explicit all-moods search.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 726.0 Tm (Favourite identity is song title plus artist, compared case-insensitively. addFavourite avoids) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 714.0 Tm (duplicates; removeFavourite removes a matching pair. getFavouriteSongs returns a defensive copy,) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 702.0 Tm (so callers cannot modify the service list directly.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 686.0 Tm (History appends every Add to History action and every successful Play button action. getHistory) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 674.0 Tm (copies the list and reverses the copy so newest entries appear first; it does not reorder the) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 662.0 Tm (stored list. clearHistory empties the list and saves the empty file.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 643.0 Tm (7. Local files and persistence) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 620.0 Tm (The default app persists favourites in favourites.txt and history in history.txt, relative to the) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 608.0 Tm (process working directory. Each line uses five pipe-separated fields: song name | artist | mood |) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 596.0 Tm (genre | duration-seconds. On startup, services read lines and reconstruct Song objects.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 580.0 Tm (File operations use java.nio.file.Files, Paths, BufferedReader/BufferedWriter and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 568.0 Tm (try-with-resources. Try-with-resources closes files automatically. Saving rewrites the current) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 556.0 Tm (whole list; loading returns if the file does not exist. A malformed field count is skipped.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 544.0 Tm (IOException and invalid duration NumberFormatException are printed to the console.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 528.0 Tm (Persistence distinction: favourites/history survive application restarts because the primary app) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 516.0 Tm (saves them to text files. They are not stored in MySQL. File writes are relative to the current) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 504.0 Tm (working directory, so launching from another directory may create/read different files.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 488.0 Tm (Potential future improvements: escape pipe/newline characters or use JSON/CSV with proper) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 476.0 Tm (escaping; validate each line independently; display a user-facing error if saving fails; use) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 464.0 Tm (immutable fields in Song; and add automated service tests.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 445.0 Tm (8. Audio previews) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 422.0 Tm (RecommendationFrame maps song titles to paths such as music/ilahi.wav. AudioPlayer stops any) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 410.0 Tm (current Clip first, obtains an AudioInputStream from a File, opens a javax.sound.sampled.Clip and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 398.0 Tm (starts it. Stop calls stop and close; dispose also stops playback when the recommendation window) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 386.0 Tm (closes.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 370.0 Tm (The current create_audio.py script generates five-second, mono, 16-bit, 44.1 kHz sine-wave WAV) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 358.0 Tm (test tones for the listed names. These are technical audio previews, not full original music) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 346.0 Tm (recordings. The checked-in Believer file is much larger than the other WAVs, so do not claim every) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 334.0 Tm (audio file was generated identically.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 318.0 Tm (Audio limitations to know: legacy playback uses filesystem-relative paths \(music/...\), so run from) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 306.0 Tm (the project root; the WAVs must exist. Clip/device/format errors are caught in the Play handler) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 294.0 Tm (and shown in a dialog. Audio loading runs directly in the button listener, so on some machines it) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 282.0 Tm (may briefly occupy the Swing UI thread.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 263.0 Tm (9. Build setup and which app is which) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 240.0 Tm (pom.xml sets Java release 17 and UTF-8, adds MySQL Connector/J 9.7.0, copies music/*.wav into the) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 228.0 Tm (build resources, uses Maven Compiler Plugin 3.13.0 and exec-maven-plugin 3.5.0. The configured) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 216.0 Tm (exec main class is App.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 200.0 Tm (The explicit Maven source directory is src. This compiles both the default packages directly under) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 188.0 Tm (src \(App, ui, service, model, data, utility\) and the additional source tree under) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 176.0 Tm (src/main/java/com/moodify. Although unusual, this is intentional in the current configuration.) Tj ET
+0.93 0.92 0.96 rg 48 88.0 499 76.0 re f
+0.12 0.12 0.16 rg BT /F1 8.3 Tf 1 0 0 1 57.0 150.0 Tm (Default: mvn exec:java) Tj ET
+0.12 0.12 0.16 rg BT /F1 8.3 Tf 1 0 0 1 57.0 139.0 Tm (Build: mvn clean package) Tj ET
+0.12 0.12 0.16 rg BT /F1 8.3 Tf 1 0 0 1 57.0 128.0 Tm (DB demo: mvn exec:java -Dexec.mainClass=com.moodify.MoodifyApp -Dexec.args=--demo) Tj ET
+0.12 0.12 0.16 rg BT /F1 8.3 Tf 1 0 0 1 57.0 117.0 Tm (DB check: mvn exec:java -Dexec.mainClass=com.moodify.MoodifyApp -Dexec.args=--check-db) Tj ET
+0.12 0.12 0.16 rg BT /F1 8.3 Tf 1 0 0 1 57.0 106.0 Tm (Payroll: mvn exec:java -Dexec.mainClass=com.moodify.payroll.PayrollConceptDemo) Tj ET
+0.75 0.72 0.82 rg BT /F1 8 Tf 1 0 0 1 510 28 Tm (Page 4 of 7) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 6851 >>
+stream
+0.12 0.10 0.22 rg 0 0 595 842 re f
+0.47 0.28 0.78 rg 0 0 595 8 re f
+0.78 0.72 0.9 rg BT /F2 8 Tf 1 0 0 1 48.0 808.0 Tm (MOODIFY | VIVA PROJECT GUIDE) Tj ET
+0.47 0.28 0.78 RG 48 798 m 547 798 l S
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 778.0 Tm (The packaged jar is not configured as a fat/uber jar; Maven execution is the simplest reliable) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 766.0 Tm (launch because Maven resolves the MySQL driver dependency when required. For the default App, no) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 754.0 Tm (MySQL server or credentials are required.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 735.0 Tm (10. Additional database-backed Moodify version) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 712.0 Tm (Under src/main/java/com/moodify, MoodifyApp launches MoodifyFrame. It uses MusicRepository as an) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 700.0 Tm (abstraction: MusicDao connects to MySQL in normal mode, while DemoMusicRepository supplies) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 688.0 Tm (in-memory sample data in --demo mode. The database-backed UI performs DAO operations in) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 676.0 Tm (SwingWorker so network/database work does not freeze the UI.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 660.0 Tm (DatabaseConnection reads MOODIFY_DB_URL \(defaults to jdbc:mysql://localhost:3306/moodify\),) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 648.0 Tm (MOODIFY_DB_USER and MOODIFY_DB_PASSWORD from environment variables. Do not put database) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 636.0 Tm (credentials in source code. schema.sql creates the database and moods, songs, song_moods,) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 624.0 Tm (favorites and listening_history tables; foreign keys connect song/mood records and indexes support) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 612.0 Tm (history ordering.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 596.0 Tm (MusicDao uses PreparedStatement parameters \(for example mood ID and song ID\) rather than) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 584.0 Tm (concatenating user values into SQL. It uses try-with-resources for Connection, Statement and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 572.0 Tm (ResultSet. This improves resource cleanup and avoids SQL injection through those parameterized) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 560.0 Tm (values.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 544.0 Tm (MoodifyApp accepts --demo and --check-db. --demo uses in-memory lists/maps; changes disappear at) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 532.0 Tm (exit and it needs no MySQL. --check-db tries a connection, prints the connected catalog and exits.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 520.0 Tm (Normal mode needs a running, initialized MySQL database and valid environment variables.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 504.0 Tm (These are distinct variants: default App uses the legacy 15-song catalogue and local text files.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 492.0 Tm (The com.moodify demo uses a separate 10-song example catalogue and in-memory state; SQL seed data) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 480.0 Tm (is another sample catalogue. Do not assume their sample records or persistence behave identically.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 464.0 Tm (Schema caveat: RegistrationUI/UserDAO code exists in the alternate source tree, but) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 452.0 Tm (database/schema.sql does not create a users table. Do not present registration as ready against) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 440.0 Tm (this schema without adding a matching table and deciding password-storage requirements.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 421.0 Tm (11. Payroll concepts demo \(separate feature\)) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 398.0 Tm (com.moodify.payroll is an educational example, not part of music recommendations. Employee is an) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 386.0 Tm (abstract Serializable class implementing Payable. SalariedEmployee and HourlyEmployee override) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 374.0 Tm (calculatePay. PayrollProcessor overloads process for varargs and List, submits calculations to a) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 362.0 Tm (fixed thread pool, collects Future results and totals the payroll. PayrollReportStore) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 350.0 Tm (serializes/deserializes a report; PayrollConceptDemo runs sample employees and prints results.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 334.0 Tm (This demonstrates abstraction, interface implementation, inheritance, method/constructor) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 322.0 Tm (overloading, wrapper types \(Integer/Double\), exceptions, multithreading, Future and Java object) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 310.0 Tm (serialization.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 291.0 Tm (12. Likely viva questions and concise answers) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 268.0 Tm (1. What is the objective?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 253.0 Tm (To demonstrate mood-based song recommendations in a desktop GUI, with search, preview playback,) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 241.0 Tm (favourites and listening history.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 225.0 Tm (2. Which class starts the app?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 210.0 Tm (App. Its main method creates services and sample data, then schedules the welcome window on) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 198.0 Tm (SwingUtilities.invokeLater.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 182.0 Tm (3. Why use SwingUtilities.invokeLater?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 167.0 Tm (Swing components should be created and updated on the Event Dispatch Thread to avoid thread-safety) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 155.0 Tm (issues.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 139.0 Tm (4. What is an enum and where is it used?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 124.0 Tm (An enum is a fixed set of constants. Mood restricts the mood choices to HAPPY, SAD, ENERGETIC,) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 112.0 Tm (CALM and ROMANTIC.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 96.0 Tm (5. Explain the recommendation logic.) Tj ET
+0.75 0.72 0.82 rg BT /F1 8 Tf 1 0 0 1 510 28 Tm (Page 5 of 7) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 5982 >>
+stream
+0.12 0.10 0.22 rg 0 0 595 842 re f
+0.47 0.28 0.78 rg 0 0 595 8 re f
+0.78 0.72 0.9 rg BT /F2 8 Tf 1 0 0 1 48.0 808.0 Tm (MOODIFY | VIVA PROJECT GUIDE) Tj ET
+0.47 0.28 0.78 RG 48 798 m 547 798 l S
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 778.0 Tm (Loop over the stored songs, compare each song mood to the chosen Mood name ignoring case, and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 766.0 Tm (return matches in a new list.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 750.0 Tm (6. What is the time complexity?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 735.0 Tm (O\(n\) per mood query because each catalogue entry is checked once.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 719.0 Tm (7. How do you avoid duplicate favourites?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 704.0 Tm (isFavourite checks title and artist case-insensitively before addFavourite inserts.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 688.0 Tm (8. Why return a copy from getFavouriteSongs?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 673.0 Tm (It protects the service-owned collection from accidental external modification.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 657.0 Tm (9. How is history ordered newest first?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 642.0 Tm (getHistory creates a copy and reverses it; the original insertion order remains unchanged.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 626.0 Tm (10. What is try-with-resources?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 611.0 Tm (A Java construct that automatically closes AutoCloseable resources such as file readers/writers,) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 599.0 Tm (JDBC connections and result sets.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 583.0 Tm (11. How does audio work?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 568.0 Tm (Java Sound reads the WAV as AudioInputStream, opens a Clip, starts it, and later stops/closes the) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 556.0 Tm (Clip.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 540.0 Tm (12. Are full songs embedded?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 525.0 Tm (No. The Python helper generates short sine-wave test tones; the app demonstrates local WAV) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 513.0 Tm (playback rather than licensed full-track streaming.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 497.0 Tm (13. What is the difference between JDK and JRE?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 482.0 Tm (The JDK includes development tools such as javac; the JRE/runtime provides what is needed to run) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 470.0 Tm (Java programs. Use JDK 17 for this project build.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 454.0 Tm (14. Why Maven?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 439.0 Tm (It manages compilation, Java version settings, dependencies, resource copying, packaging and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 427.0 Tm (execution consistently.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 411.0 Tm (15. Does the default app use the database?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 396.0 Tm (No. Default App uses sample data and local text files. The separate com.moodify.MoodifyApp) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 384.0 Tm (supports JDBC or an in-memory demo mode.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 368.0 Tm (16. How do you prevent SQL injection in the DB variant?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 353.0 Tm (DAO methods use PreparedStatement placeholders and bind values such as IDs instead of) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 341.0 Tm (concatenating them into SQL.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 325.0 Tm (17. What does SwingWorker do in the DB UI?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 310.0 Tm (Runs slow database tasks off the EDT and returns results to the UI thread, keeping the interface) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 298.0 Tm (responsive.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 282.0 Tm (18. What is a limitation you would improve?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 267.0 Tm (Search currently filters the entire catalogue even when recommendations were opened for one mood.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 255.0 Tm (I would constrain search to the displayed mood list, add service tests, and improve file) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 243.0 Tm (format/error reporting.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 227.0 Tm (19. Why are services passed to frames?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 212.0 Tm (So screens share the same application state and UI classes stay focused on presentation rather) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 200.0 Tm (than owning separate copies of the data.) Tj ET
+0.18 0.16 0.24 rg BT /F2 10.5 Tf 1 0 0 1 48.0 184.0 Tm (20. What if no songs match?) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 169.0 Tm (RecommendationFrame displays a No songs found message; getRandomSong returns null for an empty) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 157.0 Tm (library and the dashboard displays a message.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 138.0 Tm (13. Troubleshooting before a live demo) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 115.0 Tm (- mvn is not recognized: install Maven or use the IDE Maven view; reopen PowerShell after) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 103.0 Tm (  updating PATH.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 89.0 Tm (- Unsupported class version / release: verify Java 17 with java -version and mvn -version.) Tj ET
+0.75 0.72 0.82 rg BT /F1 8 Tf 1 0 0 1 510 28 Tm (Page 6 of 7) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 4656 >>
+stream
+0.12 0.10 0.22 rg 0 0 595 842 re f
+0.47 0.28 0.78 rg 0 0 595 8 re f
+0.78 0.72 0.9 rg BT /F2 8 Tf 1 0 0 1 48.0 808.0 Tm (MOODIFY | VIVA PROJECT GUIDE) Tj ET
+0.47 0.28 0.78 RG 48 798 m 547 798 l S
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 778.0 Tm (- Window does not appear: run on a desktop session, not a headless terminal/CI agent; check) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 766.0 Tm (  the Maven command completed and did not report compilation errors.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 752.0 Tm (- Audio error: confirm the music folder exists and run from the project root. Confirm Windows) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 740.0 Tm (  audio output is available.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 726.0 Tm (- Favourites/history appear missing: check favourites.txt/history.txt in the current working) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 714.0 Tm (  directory; the app stores paths relative to that directory.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 700.0 Tm (- Database app fails to connect: ensure MySQL is running, schema.sql was applied, and) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 688.0 Tm (  MOODIFY_DB_USER / MOODIFY_DB_PASSWORD are set. Use --check-db to isolate connectivity.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 674.0 Tm (- If source contains emojis or other non-ASCII text and you compile manually, pass javac) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 662.0 Tm (  -encoding UTF-8. Maven is already configured for UTF-8.) Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 645.0 Tm (14. A strong 30-second project explanation) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 622.0 Tm ("Moodify is a Java 17 Swing desktop application that recommends songs based on a selected mood.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 610.0 Tm (App initializes a sample catalogue and shares recommendation, favourite and history services) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 598.0 Tm (across the screens. Mood selection filters the catalogue; the recommendation screen adds) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 586.0 Tm (title/artist search, WAV preview playback and favourite/history actions. In the default version,) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 574.0 Tm (favourites and history are persisted to local text files. The project also includes a separate) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 562.0 Tm (JDBC/MySQL implementation and a payroll demo that demonstrate additional Java concepts.") Tj ET
+0.54 0.34 0.82 rg BT /F2 15 Tf 1 0 0 1 48.0 543.0 Tm (15. Files to open if the teacher asks) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 520.0 Tm (- src/App.java - startup and dependency wiring.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 506.0 Tm (- src/model/Song.java and src/model/Mood.java - model and enum.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 492.0 Tm (- src/data/SongData.java - hard-coded catalogue.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 478.0 Tm (- src/service/RecommendationService.java - mood filtering/random selection.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 464.0 Tm (- src/service/FavouriteService.java and HistoryService.java - persistence logic.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 450.0 Tm (- src/ui/DashboardFrame.java, MoodSelectionPanel.java and RecommendationFrame.java - main UI) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 438.0 Tm (  and flow.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 424.0 Tm (- src/utility/AudioPlayer.java and create_audio.py - WAV playback and test-tone generation.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 410.0 Tm (- pom.xml and README.md - build/run configuration.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 396.0 Tm (- src/main/java/com/moodify/dao/MusicDao.java and database/schema.sql - optional JDBC) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 384.0 Tm (  implementation.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 50.0 370.0 Tm (- src/main/java/com/moodify/payroll - separate payroll concepts example.) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 356.0 Tm (Build verification during preparation: mvn clean package completed successfully in the current) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 344.0 Tm (workspace. Always run the build again after any last-minute edits, and do one full GUI demo before) Tj ET
+0.14 0.16 0.22 rg BT /F1 9.1 Tf 1 0 0 1 48.0 332.0 Tm (presenting.) Tj ET
+0.75 0.72 0.82 rg BT /F1 8 Tf 1 0 0 1 510 28 Tm (Page 7 of 7) Tj ET
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000161 00000 n 
+0000000231 00000 n 
+0000000306 00000 n 
+0000000442 00000 n 
+0000001954 00000 n 
+0000002090 00000 n 
+0000008765 00000 n 
+0000008902 00000 n 
+0000015922 00000 n 
+0000016060 00000 n 
+0000023303 00000 n 
+0000023441 00000 n 
+0000030345 00000 n 
+0000030483 00000 n 
+0000036518 00000 n 
+0000036656 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+41365
+%%EOF
